@@ -1,0 +1,20 @@
+{
+  "name": "onefile-bundler",
+  "version": "1.0.0",
+  "description": "Bundle a React app into one self-contained index.html — CSS modules and images inlined as data URIs, runs from file://",
+  "type": "module",
+  "author": "Vaibhav Reddy A <https://github.com/vaibhav-reddy-a>",
+  "license": "MIT",
+  "scripts": {
+    "example": "node build.mjs --src example/src --title 'onefile example' --out example/dist/index.html"
+  },
+  "dependencies": {
+    "esbuild": "^0.28.0",
+    "postcss": "^8.5.14",
+    "postcss-modules": "^6.0.1"
+  },
+  "devDependencies": {
+    "react": "^19.2.6",
+    "react-dom": "^19.2.6"
+  }
+}
